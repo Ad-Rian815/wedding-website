@@ -1,0 +1,5 @@
+export { Gallery }      from './Sections'
+export { WeddingParty } from './Sections'
+export { FAQ }          from './Sections'
+export { Footer }       from './Sections'
+export { StickyRSVP }  from './Sections'
